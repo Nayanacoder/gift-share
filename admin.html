@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32">
+  <title>Organizer | Christmas Gift Exchange</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell admin-shell">
+    <header class="hero">
+      <p class="eyebrow">Organizer area</p>
+      <h1>🎁 Gift manager</h1>
+      <p class="intro">Sign in to add gifts and see who reserved each one.</p>
+      <a class="back-link" href="index.html">← Back to gift list</a>
+    </header>
+
+    <section id="adminSetupNotice" class="notice" hidden>
+      Add Firebase settings and enable Email/Password Authentication. See README.md.
+    </section>
+
+    <section id="loginPanel" class="panel">
+      <h2>Organizer sign in</h2>
+      <form id="loginForm" class="stack">
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button class="button button-primary" type="submit">Sign in</button>
+        <p id="loginError" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="toolbar">
+        <h2>Manage gifts</h2>
+        <button id="logoutButton" class="button button-quiet" type="button">Sign out</button>
+      </div>
+      <form id="addGiftForm" class="panel stack">
+        <h3>Add a gift</h3>
+        <label for="giftName">Gift name</label>
+        <input id="giftName" maxlength="90" required>
+        <label for="giftDescription">Description (optional)</label>
+        <textarea id="giftDescription" rows="2" maxlength="180"></textarea>
+        <button class="button button-primary" type="submit">Add to list</button>
+        <p id="addGiftError" class="error" role="alert"></p>
+      </form>
+      <h2>Reservations</h2>
+      <p class="muted">Only the organizer can see participant names.</p>
+      <section id="adminGiftList" class="gift-grid"></section>
+    </section>
+  </main>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173d30">
+
+  <title>A Little Christmas Magic</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero-decoration decoration-left">✦</div>
+    <div class="hero-decoration decoration-right">✧</div>
+
+    <div class="hero-content">
+      <div class="eyebrow">
+        <span>✦</span> THE SEASON OF GIVING <span>✦</span>
+      </div>
+
+      <div class="hero-tree" aria-hidden="true">🎄</div>
+
+      <h1>A Little Christmas<br><em>Magic</em></h1>
+
+      <p class="hero-description">
+        A little something for everyone, wrapped with love.
+        Pick a gift you'd like to bring to our Christmas celebration!
+      </p>
+
+      <a href="#gifts" class="explore-button">
+        Explore the gifts <span>↓</span>
+      </a>
+
+      <div class="hero-footer">MADE WITH ♥ AND A LITTLE CHRISTMAS MAGIC</div>
+    </div>
+  </header>
+
+  <main class="main-content" id="gifts">
+    <section class="intro-section">
+      <div class="section-kicker">THE CHRISTMAS COLLECTION</div>
+      <h2>Find your little <em>surprise</em></h2>
+      <p>Browse the gifts and reserve one you'd love to bring.</p>
+    </section>
+
+    <section class="progress-section" aria-live="polite">
+      <div class="progress-copy">
+        <span class="progress-label">Gifts finding their homes</span>
+        <span id="progress-count">Loading...</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <div class="gift-toolbar">
+      <span class="gift-count" id="gift-count">Our little gift collection</span>
+      <span class="live-indicator"><span></span> LIVE UPDATES</span>
+    </div>
+
+    <section class="gift-grid" id="gift-grid" aria-label="Christmas gifts">
+      <div class="loading-state">
+        <div class="loading-icon">🎁</div>
+        <p>Unwrapping the gift collection...</p>
+      </div>
+    </section>
+
+    <section class="closing-note">
+      <div class="closing-star">✧</div>
+      <h2>The best gifts are the ones<br>given with <em>love.</em></h2>
+      <p>Thank you for making this Christmas special.</p>
+      <div class="closing-decoration">❄ &nbsp; ✦ &nbsp; ❄</div>
+    </section>
+  </main>
+
+  <footer>
+    <span>MADE FOR A MERRY LITTLE CHRISTMAS</span>
+    <span>♥</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

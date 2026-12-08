@@ -1,0 +1,26 @@
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /reservations/{giftId} {
+
+      // Everyone can see which gifts are reserved.
+      allow read: if true;
+
+      // A signed-in anonymous session can reserve an available gift.
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['uid', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.createdAt == request.time;
+
+      // Only the original anonymous session can cancel.
+      allow delete: if request.auth != null
+        && resource.data.uid == request.auth.uid;
+
+      // Reservations cannot be modified.
+      allow update: if false;
+    }
+  }
+}
