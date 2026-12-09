@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="5" dy="10" stdDeviation="7" flood-color="#2e2119" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="terracotta" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97b54"/>
+      <stop offset="35%" stop-color="#c4633d"/>
+      <stop offset="80%" stop-color="#9e4726"/>
+      <stop offset="100%" stop-color="#7d3419"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8cfb0"/>
+      <stop offset="55%" stop-color="#6e9e79"/>
+      <stop offset="100%" stop-color="#446e4e"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Terracotta Pot Body -->
+    <path d="M62 114 L138 114 L127 166 C125 172 114 176 100 176 C86 176 75 172 73 166 Z" fill="url(#terracotta)"/>
+    <!-- Pot Rim -->
+    <path d="M56 98 L144 98 L141 115 C141 119 122 122 100 122 C78 122 59 119 59 115 Z" fill="url(#terracotta)"/>
+    <line x1="59" y1="115" x2="141" y2="115" stroke="#6e2b12" stroke-width="2" opacity="0.5"/>
+    <!-- Pot Opening & Dark Potting Soil -->
+    <ellipse cx="100" cy="98" rx="44" ry="12" fill="#b3532e"/>
+    <ellipse cx="100" cy="99" rx="39" ry="9.5" fill="#3b281c"/>
+    <!-- Perlite white mineral flecks in soil -->
+    <circle cx="74" cy="99" r="2.2" fill="#ebe6df"/>
+    <circle cx="124" cy="101" r="2.5" fill="#ebe6df"/>
+    <circle cx="86" cy="104" r="1.8" fill="#dfd9d0"/>
+    <circle cx="115" cy="96" r="1.6" fill="#ebe6df"/>
+
+    <!-- Echeveria Succulent Rosette Leaves -->
+    <!-- Back outer leaves -->
+    <path d="M100 88 C86 70 72 64 60 68 C66 80 78 90 96 94 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M100 88 C114 70 128 64 140 68 C134 80 122 90 104 94 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M100 84 C92 62 94 46 100 38 C106 46 108 62 100 84 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M94 86 C78 66 72 52 76 44 C86 50 94 64 98 84 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M106 86 C122 66 128 52 124 44 C114 50 106 64 102 84 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <!-- Mid layer fleshy leaves -->
+    <path d="M96 92 C76 84 60 84 52 92 C62 100 78 102 96 97 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M104 92 C124 84 140 84 148 92 C138 100 122 102 104 97 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M98 94 C86 102 76 110 74 118 C86 116 96 108 100 98 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <path d="M102 94 C114 102 124 110 126 118 C114 116 104 108 100 98 Z" fill="url(#leafGrad)" stroke="#446e4e" stroke-width="1"/>
+    <!-- Inner tight rosette crown -->
+    <path d="M100 88 C93 76 94 66 100 60 C106 66 107 76 100 88 Z" fill="#b8dec0" stroke="#53805e" stroke-width="0.9"/>
+    <path d="M98 90 C88 82 82 76 82 70 C90 72 96 78 100 88 Z" fill="#b8dec0" stroke="#53805e" stroke-width="0.9"/>
+    <path d="M102 90 C112 82 118 76 118 70 C110 72 104 78 100 88 Z" fill="#b8dec0" stroke="#53805e" stroke-width="0.9"/>
+    <circle cx="100" cy="87" r="4" fill="#cde8d3"/>
+  </g>
+</svg>

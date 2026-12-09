@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <filter id="calShadow" x="-20%" y="-20%" width="145%" height="145%">
+      <feDropShadow dx="5" dy="11" stdDeviation="7" flood-color="#2b2118" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="woodStand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9b38c"/>
+      <stop offset="45%" stop-color="#b88b5e"/>
+      <stop offset="100%" stop-color="#8c6239"/>
+    </linearGradient>
+    <linearGradient id="woodBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c99e73"/>
+      <stop offset="100%" stop-color="#7d542d"/>
+    </linearGradient>
+    <linearGradient id="cardPaper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#ebe4d8"/>
+    </linearGradient>
+    <linearGradient id="headerAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c96b53"/>
+      <stop offset="100%" stop-color="#a84e38"/>
+    </linearGradient>
+    <linearGradient id="brassRing" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e7628"/>
+      <stop offset="45%" stop-color="#f5df9d"/>
+      <stop offset="100%" stop-color="#8c651c"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#calShadow)">
+    <!-- Back wooden A-frame easel leg -->
+    <polygon points="154,68 176,184 188,180 164,66" fill="#7a522c"/>
+
+    <!-- Stacked back paper pages (3D thickness) -->
+    <polygon points="62,56 164,56 176,178 52,178" fill="#dfd7ca"/>
+    <polygon points="60,54 162,54 174,176 50,176" fill="#ece6dc"/>
+
+    <!-- Front Calendar Page -->
+    <polygon points="58,52 160,52 172,174 48,174" fill="url(#cardPaper)" stroke="#dcd3c5" stroke-width="0.8"/>
+
+    <!-- Terracotta Month Banner -->
+    <polygon points="58,52 160,52 163,82 55,82" fill="url(#headerAccent)"/>
+
+    <!-- Month & Year Typography -->
+    <text x="109" y="71" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#ffffff" text-anchor="middle">DEC 2026</text>
+
+    <!-- Twin-wire Brass Spiral Binding Rings at Top -->
+    <g>
+      <rect x="70" y="43" width="4.5" height="15" rx="2.2" fill="url(#brassRing)"/>
+      <circle cx="72.2" cy="58" r="2.2" fill="#4a3723"/>
+      <rect x="93" y="43" width="4.5" height="15" rx="2.2" fill="url(#brassRing)"/>
+      <circle cx="95.2" cy="58" r="2.2" fill="#4a3723"/>
+      <rect x="116" y="43" width="4.5" height="15" rx="2.2" fill="url(#brassRing)"/>
+      <circle cx="118.2" cy="58" r="2.2" fill="#4a3723"/>
+      <rect x="139" y="43" width="4.5" height="15" rx="2.2" fill="url(#brassRing)"/>
+      <circle cx="141.2" cy="58" r="2.2" fill="#4a3723"/>
+    </g>
+
+    <!-- Weekday Column Headers -->
+    <g font-family="Helvetica, Arial, sans-serif" font-size="6.8" font-weight="700" fill="#8c7d6b" text-anchor="middle">
+      <text x="66" y="95">S</text>
+      <text x="80.5" y="95">M</text>
+      <text x="95" y="95">T</text>
+      <text x="109.5" y="95">W</text>
+      <text x="124" y="95">T</text>
+      <text x="138.5" y="95">F</text>
+      <text x="153" y="95">S</text>
+    </g>
+    <line x1="60" y1="99" x2="159" y2="99" stroke="#e3dbd0" stroke-width="0.9"/>
+
+    <!-- Calendar Dates Grid -->
+    <g font-family="Helvetica, Arial, sans-serif" font-size="7.5" font-weight="500" fill="#3d352e" text-anchor="middle">
+      <!-- Row 1 -->
+      <text x="95" y="111">1</text>
+      <text x="109.5" y="111">2</text>
+      <text x="124" y="111">3</text>
+      <text x="138.5" y="111">4</text>
+      <text x="153" y="111">5</text>
+      <!-- Row 2 (Highlight today: 9) -->
+      <text x="65" y="124" fill="#c96b53">6</text>
+      <text x="79.5" y="124">7</text>
+      <text x="94.5" y="124">8</text>
+      <circle cx="109.5" cy="121.5" r="5.5" fill="#c96b53"/>
+      <text x="109.5" y="124" fill="#ffffff" font-weight="700">9</text>
+      <text x="124.5" y="124">10</text>
+      <text x="139" y="124">11</text>
+      <text x="154" y="124">12</text>
+      <!-- Row 3 -->
+      <text x="64" y="137" fill="#c96b53">13</text>
+      <text x="79" y="137">14</text>
+      <text x="94" y="137">15</text>
+      <text x="109.5" y="137">16</text>
+      <text x="124.5" y="137">17</text>
+      <text x="139.5" y="137">18</text>
+      <text x="154.5" y="137">19</text>
+      <!-- Row 4 -->
+      <text x="63" y="150" fill="#c96b53">20</text>
+      <text x="78.5" y="150">21</text>
+      <text x="94" y="150">22</text>
+      <text x="109.5" y="150">23</text>
+      <text x="125" y="150">24</text>
+      <text x="140" y="150">25</text>
+      <text x="155" y="150">26</text>
+      <!-- Row 5 -->
+      <text x="62" y="163" fill="#c96b53">27</text>
+      <text x="78" y="163">28</text>
+      <text x="93.5" y="163">29</text>
+      <text x="109.5" y="163">30</text>
+      <text x="125.5" y="163">31</text>
+    </g>
+
+    <!-- Solid Oak Wooden Base Pedestal -->
+    <polygon points="40,174 180,174 184,186 36,186" fill="url(#woodStand)"/>
+    <polygon points="36,186 184,186 182,193 38,193" fill="url(#woodBase)"/>
+    <!-- Subtle wood grain highlight -->
+    <line x1="43" y1="178" x2="177" y2="178" stroke="#edd0b0" stroke-width="1.1" opacity="0.6"/>
+  </g>
+</svg>

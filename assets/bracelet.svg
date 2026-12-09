@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="7" stdDeviation="5" flood-color="#2e2418" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e2a8"/>
+      <stop offset="50%" stop-color="#cfa349"/>
+      <stop offset="100%" stop-color="#9e7424"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#cbbba6"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Delicate gold cable chain circle -->
+    <circle cx="100" cy="100" r="54" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-dasharray="5 2.2"/>
+    <circle cx="100" cy="100" r="54" fill="none" stroke="#b58932" stroke-width="1" opacity="0.6"/>
+    <!-- Lobster clasp at top -->
+    <path d="M94 46 C94 41 104 41 105 46 C105 49 101 50 97 49" fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Extender chain with tag -->
+    <path d="M107 46 Q124 38 142 46" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="3.5 2"/>
+    <circle cx="145" cy="48" r="4.5" fill="url(#gold)" stroke="#9e7424" stroke-width="0.8"/>
+    <!-- Dangling Baroque Pearls -->
+    <!-- Left Pearl -->
+    <line x1="46" y1="100" x2="36" y2="104" stroke="url(#gold)" stroke-width="1.5"/>
+    <ellipse cx="30" cy="106" rx="7.5" ry="6" transform="rotate(-15 30 106)" fill="url(#pearl)"/>
+    <circle cx="28" cy="104" r="2" fill="#ffffff" opacity="0.9"/>
+    <!-- Bottom-Left Pearl -->
+    <line x1="62" y1="138" x2="54" y2="147" stroke="url(#gold)" stroke-width="1.5"/>
+    <ellipse cx="49" cy="153" rx="6.5" ry="8" transform="rotate(35 49 153)" fill="url(#pearl)"/>
+    <circle cx="47" cy="150" r="2" fill="#ffffff" opacity="0.9"/>
+    <!-- Bottom Center Medallion Coin Charm -->
+    <line x1="100" y1="154" x2="100" y2="162" stroke="url(#gold)" stroke-width="1.8"/>
+    <circle cx="100" cy="171" r="10" fill="url(#gold)" stroke="#9e7424" stroke-width="1"/>
+    <circle cx="100" cy="171" r="7.5" fill="none" stroke="#fff2cc" stroke-width="0.9" opacity="0.8"/>
+    <path d="M100 166 L101.5 169.5 L105 171 L101.5 172.5 L100 176 L98.5 172.5 L95 171 L98.5 169.5 Z" fill="#9e7424" opacity="0.75"/>
+    <!-- Bottom-Right Pearl -->
+    <line x1="138" y1="138" x2="146" y2="147" stroke="url(#gold)" stroke-width="1.5"/>
+    <ellipse cx="151" cy="153" rx="6.5" ry="8" transform="rotate(-35 151 153)" fill="url(#pearl)"/>
+    <circle cx="149" cy="150" r="2" fill="#ffffff" opacity="0.9"/>
+    <!-- Right Pearl -->
+    <line x1="154" y1="100" x2="164" y2="104" stroke="url(#gold)" stroke-width="1.5"/>
+    <ellipse cx="170" cy="106" rx="7.5" ry="6" transform="rotate(15 170 106)" fill="url(#pearl)"/>
+    <circle cx="168" cy="104" r="2" fill="#ffffff" opacity="0.9"/>
+  </g>
+</svg>

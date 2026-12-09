@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="5" dy="10" stdDeviation="7" flood-color="#2e2318" flood-opacity="0.25"/>
+    </filter>
+    <linearGradient id="kraftTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dec19b"/>
+      <stop offset="100%" stop-color="#c4a278"/>
+    </linearGradient>
+    <linearGradient id="kraftSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b59267"/>
+      <stop offset="100%" stop-color="#9c7950"/>
+    </linearGradient>
+    <linearGradient id="redRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e33636"/>
+      <stop offset="50%" stop-color="#bd1919"/>
+      <stop offset="100%" stop-color="#850c0c"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(14 100 100)" filter="url(#shadow)">
+    <!-- Kraft Box Side Depth (3D perspective) -->
+    <polygon points="44,136 144,136 144,152 44,152" fill="url(#kraftSide)"/>
+    <polygon points="144,52 156,64 156,152 144,136" fill="#8f6d46"/>
+    <!-- Kraft Box Top Face -->
+    <rect x="44" y="52" width="100" height="84" rx="2" fill="url(#kraftTop)"/>
+    <!-- Subtle Kraft paper fiber lines -->
+    <line x1="44" y1="136" x2="144" y2="136" stroke="#7d5c38" stroke-width="1" opacity="0.5"/>
+
+    <!-- Vertical Red Satin Ribbon -->
+    <rect x="86" y="52" width="16" height="84" fill="url(#redRibbon)"/>
+    <rect x="86" y="136" width="16" height="16" fill="#850c0c"/>
+    <!-- Horizontal Red Satin Ribbon -->
+    <rect x="44" y="86" width="100" height="16" fill="url(#redRibbon)"/>
+    <polygon points="144,86 156,98 156,114 144,102" fill="#850c0c"/>
+    <!-- Ribbon sheen -->
+    <line x1="90" y1="52" x2="90" y2="136" stroke="#ff8a8a" stroke-width="1.2" opacity="0.45"/>
+    <line x1="44" y1="90" x2="144" y2="90" stroke="#ff8a8a" stroke-width="1.2" opacity="0.45"/>
+
+    <!-- Silk Bow Tails -->
+    <path d="M94 94 L68 124 L78 126 L82 132 L94 98 Z" fill="url(#redRibbon)"/>
+    <path d="M94 94 L122 122 L112 125 L108 131 L94 98 Z" fill="url(#redRibbon)"/>
+
+    <!-- Silk Bow Loops -->
+    <path d="M94 94 C74 70 54 74 58 90 C61 102 80 100 94 94 Z" fill="url(#redRibbon)" stroke="#750909" stroke-width="0.8"/>
+    <path d="M94 94 C114 70 134 74 130 90 C127 102 108 100 94 94 Z" fill="url(#redRibbon)" stroke="#750909" stroke-width="0.8"/>
+    <path d="M94 94 C78 62 64 62 66 76 C68 86 84 90 94 94 Z" fill="#d62424"/>
+    <path d="M94 94 C110 62 124 62 122 76 C120 86 104 90 94 94 Z" fill="#d62424"/>
+
+    <!-- Center Ribbon Knot -->
+    <rect x="87" y="87" width="14" height="14" rx="4" fill="url(#redRibbon)" stroke="#750909" stroke-width="0.9"/>
+    <path d="M90 90 Q94 88 98 90" fill="none" stroke="#ff9e9e" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

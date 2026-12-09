@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="4" dy="8" stdDeviation="6" flood-color="#2b1e16" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="amberBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3a857"/>
+      <stop offset="50%" stop-color="#b56c26"/>
+      <stop offset="100%" stop-color="#6e380d"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="tortoise" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <rect width="60" height="60" fill="url(#amberBase)"/>
+      <ellipse cx="14" cy="15" rx="11" ry="7" fill="#2e1505" opacity="0.85"/>
+      <ellipse cx="42" cy="12" rx="9" ry="12" fill="#3a1b07" opacity="0.8"/>
+      <ellipse cx="26" cy="36" rx="14" ry="8" fill="#240f03" opacity="0.88"/>
+      <ellipse cx="52" cy="44" rx="10" ry="9" fill="#47220a" opacity="0.75"/>
+      <ellipse cx="8" cy="48" rx="8" ry="6" fill="#2e1505" opacity="0.8"/>
+      <circle cx="32" cy="18" r="4" fill="#f2c47c" opacity="0.5"/>
+      <circle cx="15" cy="32" r="3" fill="#f2c47c" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <g transform="rotate(-28 100 100)" filter="url(#shadow)">
+    <!-- Back claw teeth -->
+    <path d="M46 112 L48 134 C48 137 53 137 54 134 L57 114 L63 114 L65 136 C65 139 70 139 71 136 L74 114 L81 114 L83 137 C83 140 88 140 89 137 L92 114 L99 114 L101 137 C101 140 106 140 107 137 L110 114 L117 114 L119 136 C119 139 124 139 125 136 L128 114 L135 114 L137 134 C137 137 142 137 143 134 L146 112 Z" fill="#47220a"/>
+    <!-- Hinge spring -->
+    <rect x="86" y="64" width="28" height="14" rx="3" fill="#b89b6a" stroke="#7a6239" stroke-width="1.5"/>
+    <line x1="93" y1="64" x2="93" y2="78" stroke="#5e4926" stroke-width="2"/>
+    <line x1="100" y1="64" x2="100" y2="78" stroke="#5e4926" stroke-width="2"/>
+    <line x1="107" y1="64" x2="107" y2="78" stroke="#5e4926" stroke-width="2"/>
+    <!-- Top handle grip -->
+    <path d="M74 74 L74 56 C74 50 80 46 88 46 L112 46 C120 46 126 50 126 56 L126 74 Z" fill="url(#tortoise)" stroke="#3a1b07" stroke-width="1.5"/>
+    <!-- Main arched body with cutout -->
+    <path fill-rule="evenodd" d="M36 96 C36 78 52 70 76 70 L124 70 C148 70 164 78 164 96 L160 116 L40 116 Z M62 84 C55 84 52 88 52 94 L52 98 L148 98 L148 94 C148 88 145 84 138 84 Z" fill="url(#tortoise)" stroke="#3a1b07" stroke-width="1.5"/>
+    <!-- Front interlocking teeth -->
+    <path d="M40 114 L43 139 C43.5 143 49 143 50 139 L54 114 L60 114 L63 141 C63.5 145 69 145 70 141 L74 114 L80 114 L83 142 C83.5 146 89 146 90 142 L94 114 L106 114 L110 142 C111 146 116.5 146 117 142 L120 114 L126 114 L130 141 C131 145 136.5 145 137 141 L140 114 L146 114 L150 139 C151 143 156.5 143 157 139 L160 114 Z" fill="url(#tortoise)" stroke="#2e1505" stroke-width="1.3"/>
+    <!-- Specular acrylic highlight -->
+    <path d="M48 76 C65 72 135 72 152 76" fill="none" stroke="#fff6e5" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+    <path d="M80 51 L120 51" fill="none" stroke="#fff6e5" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

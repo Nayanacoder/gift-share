@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="7" stdDeviation="5" flood-color="#1f2922" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e2a8"/>
+      <stop offset="50%" stop-color="#cfa349"/>
+      <stop offset="100%" stop-color="#9e7424"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#4fd18b"/>
+      <stop offset="35%" stop-color="#158049"/>
+      <stop offset="75%" stop-color="#084c29"/>
+      <stop offset="100%" stop-color="#2bb86e"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Fine gold chain drape -->
+    <path d="M96 34 C56 38 44 74 52 108 C60 138 86 154 100 158 C114 154 140 138 148 108 C156 74 144 38 104 34" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="3.2 1.4"/>
+    <!-- Spring clasp & extender chain at top -->
+    <circle cx="96" cy="34" r="3.5" fill="none" stroke="url(#gold)" stroke-width="1.8"/>
+    <path d="M104 34 Q122 26 140 35" fill="none" stroke="url(#gold)" stroke-width="1.7" stroke-dasharray="3 1.8"/>
+    <circle cx="143" cy="37" r="4" fill="url(#gold)"/>
+    <!-- Gold bail -->
+    <ellipse cx="100" cy="158" rx="2.5" ry="4" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <!-- Gold bezel setting -->
+    <path d="M100 161 C105 167 109 173 109 179 C109 185 105 189 100 189 C95 189 91 185 91 179 C91 173 95 167 100 161 Z" fill="url(#gold)"/>
+    <!-- Faceted Emerald Gemstone -->
+    <path d="M100 163.5 C104 168.5 107 173.5 107 178.8 C107 183.5 104 186.8 100 186.8 C96 186.8 93 183.5 93 178.8 C93 173.5 96 168.5 100 163.5 Z" fill="url(#emerald)"/>
+    <!-- Emerald table & facets -->
+    <polygon points="100,168 103.5,175 102,183 98,183 96.5,175" fill="#27ab64" opacity="0.65"/>
+    <path d="M100 163.5 L100 168 M93 178.8 L96.5 175 M107 178.8 L103.5 175 M96 185 L98 183 M104 185 L102 183" stroke="#9ef5c5" stroke-width="0.8" opacity="0.8"/>
+    <ellipse cx="97.5" cy="174" rx="1.4" ry="3.2" transform="rotate(-15 97.5 174)" fill="#ffffff" opacity="0.85"/>
+  </g>
+</svg>
